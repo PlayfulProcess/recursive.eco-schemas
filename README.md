@@ -19,7 +19,7 @@ your own, please write to pp@playfulprocess.com.
 ## Where things live now (Dec 17 2026)
 
 This repo started as the home of every grammar. The big families have since moved to repos of
-their own, each a channel on recursive.eco and synced with it both ways:
+their own (the first four are also channels on recursive.eco, synced with it both ways):
 
 | Family | Repo | Site |
 |---|---|---|
