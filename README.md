@@ -16,6 +16,23 @@ race toward recursive self-improvement.
 If your work appears here and you'd like it featured differently, removed, or given a shelf of
 your own, please write to pp@playfulprocess.com.
 
+## Where things live now (Dec 17 2026)
+
+This repo started as the home of every grammar. The big families have since moved to repos of
+their own (the first four are also channels on recursive.eco, synced with it both ways):
+
+| Family | Repo | Site |
+|---|---|---|
+| Tarot | [recursive-tarot](https://github.com/PlayfulProcess/recursive-tarot) | [tarot.recursive.eco](https://tarot.recursive.eco) |
+| I Ching | [recursive-iching](https://github.com/PlayfulProcess/recursive-iching) | [iching.recursive.eco](https://iching.recursive.eco) |
+| Astrology | [recursive-astrology](https://github.com/PlayfulProcess/recursive-astrology) | [astro.recursive.eco](https://astro.recursive.eco) |
+| AI and learning | [recursive-learning](https://github.com/PlayfulProcess/recursive-learning) | [learning.recursive.eco](https://learning.recursive.eco) |
+| Kids' books | [recursive-kids-stories-club](https://github.com/PlayfulProcess/recursive-kids-stories-club) | |
+
+Edit a deck or book in its own repo; the copies here of those families are an archive. This repo
+keeps the grammar format (`GRAMMAR_FORMAT.md`, the canonical copy) and the grammars that have no
+other home.
+
 ## Printable Alice in Wonderland Chapter Books
 
 Twelve illustrated chapter books of Lewis Carroll's complete original text in ALL CAPS, with 105 public domain illustrations from 10+ artists (1864-1933). Print at home, fold in half, read to your kids.
